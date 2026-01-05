@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aseeléra Bakes</title>
+    <link rel="stylesheet" href="Bakerystyles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Playpen+Sans+Arabic:wght@100;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=IM+Fell+English:ital@0;1&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Nastaliq+Urdu:wght@400..700&family=Pacifico&family=Playpen+Sans+Arabic:wght@100..800&family=Tagesschrift&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body dir="rtl">
+    <nav class="menu">
+        <ul>
+            <li><a href="#">الرئيسية</a> </li>
+            <li><a href="#">عن Aseeléra</a> </li>
+            <li><a href="#">مخبوزاتنا</a> </li>
+            <li><a href="#">ورش العمل</a> </li>
+            <li><a href="#">تواصل معنا</a> </li>
+        </ul>
+    </nav>
+
+<section class="banner">
+    <header>
+        <h2 class="brand">Aseeléra Bakery</h2>
+        <div class="toggle" onclick="toggleMenue();"></div>
+        <script>
+function toggleMenue() {
+    document.querySelector('.menu').classList.toggle('active');
+}
+</script>
+    </header>
+
+    <video src="./ym.mp4" autoplay loop muted></video>
+   
+    <div class="overlay"></div>
+    <div class="text">
+       
+        <h2>صُنعت بحب</h2>
+        <h3>كل قضمة سعادة</h3>
+        <p>
+            في Aseeléra، نخبز كل رغيف وكعكه بحب وشغف، مستخدمين أفضل المكونات الطبيعية، لنقدّم لكم تجربة طعم فريدة تمزج بين الخبز الطازج والجودة في كل لقمة، حيث يلتقي الطعم الأصيل مع لمسة من التميز، لتصبح كل وجبة رحلة صغيرة من المتعة والذكريات التي لا تُنسى.
+        </p>
+        <a href="#">احجز الآن وتذوق الطعم الذي يملأ القلب ابتسامة!</a>
+    </div>
+    <ul class="sci">
+         <li><a href="#"><img src="./images/twitter.jpeg" alt=""/></a> </li>
+          <li><a href="#"><img src="./images/facebook.jpeg" alt=""/></a> </li>
+           <li><a href="#"><img src="./images/insta.jpeg" alt=""/></a> </li>
+    </ul>
+   
+</section>
+
+</body>
+</html>
